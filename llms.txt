@@ -1,0 +1,27 @@
+# Branchlore Games Ltd
+
+> Branchlore Games Ltd is an independent game studio in Kolkata, India. The team is Kanchan Ghosh (software developer and game developer) and Avirup Chatterjee (musician and video artist). It makes action and arcade games for Android: Steel of Fire (WW2 tank battle), Lane End (first-person bike chase) and Top Fly (aerial shooter), with The Last Inca Runner and Build Your Way in development.
+
+Contact: vyomgamesltd@gmail.com. Publishers and portals are welcome to get in touch.
+
+## Games
+
+- [Steel of Fire: WW2 Tank Battle](https://branchlore.online/games/steel-of-fire/): Drive your tank through seven chapters of war: ruined city, open country and jungle. Play: https://play.google.com/store/apps/details?id=com.mitgh.steeloffire Video: https://branchlore.online/assets/video/steel-of-fire-gameplay.mp4
+- [Lane End](https://branchlore.online/games/lane-end/): First-person bike chase: shoot, dodge and nitro through five cities. Play: https://play.google.com/store/apps/details?id=com.mitgh.laneend
+- [Top Fly](https://branchlore.online/games/top-fly/): Fast aerial shooting action. Dodge, aim and chase high scores. Play: https://play.google.com/store/apps/details?id=com.mitgh.topfly Video: https://branchlore.online/assets/video/top-fly.mp4
+- [The Last Inca Runner](https://branchlore.online/games/last-inca-runner/): An Inca captain holds the ford and the stair against Huascar's soldiers. In development. Video: https://branchlore.online/assets/video/last-inca-runner.mp4
+- [Build Your Way!](https://branchlore.online/games/build-your-way/): Roll the mixer, earn coins and climb from site to suite. In development. Video: https://branchlore.online/assets/video/build-your-way.mp4
+
+## Team
+
+- Kanchan Ghosh: software developer and game developer, Kolkata.
+- Avirup Chatterjee: expert musician and video artist, Kolkata.
+
+## Pages
+
+- [Home, games, direct links, team and FAQ](https://branchlore.online/)
+- [Full text version of this site](https://branchlore.online/llms-full.txt)
+
+## Optional
+
+- [Sitemap](https://branchlore.online/sitemap.xml)
