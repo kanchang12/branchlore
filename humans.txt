@@ -1,0 +1,9 @@
+/* TEAM */
+Founder: Kanchan Ghosh
+Musician and video artist: Avirup Chatterjee
+Contact: vyomgamesltd@gmail.com
+Location: Kolkata, India
+
+/* SITE */
+Last update: 2026-12-06
+Standards: HTML5, CSS3, JSON-LD
